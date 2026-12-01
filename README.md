@@ -1,4 +1,6 @@
-will decorate this later
+
+<img width="640" height="310" alt="2026-11-10 (1)" src="https://github.com/user-attachments/assets/d2c51a55-e1fb-4952-8c1e-8f2e96a6e1ff" />
+  im here usually ...   will decorate this later
 </br>
 
 </br>
